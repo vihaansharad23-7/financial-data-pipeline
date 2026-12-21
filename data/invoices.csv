@@ -1,0 +1,6 @@
+invoice_id,client_name,invoice_date,invoice_amount,currency
+INV001,ABC Technologies,2026-12-01,150000,INR
+INV002,Orion Solutions,2026-12-02,85000,INR
+INV003,Vertex Consulting,2026-12-03,120000,INR
+INV004,Nova Enterprises,2026-12-04,95000,INR
+INV005,ABC Technologies,2026-12-05,200000,INR
