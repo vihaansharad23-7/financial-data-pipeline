@@ -1,0 +1,17 @@
+[project]
+name = "financial-data-pipeline"
+version = "0.1.0"
+description = "Financial data processing, validation, reconciliation and analytics platform"
+readme = "README.md"
+authors = [
+    { name = "Vihaan Sharad Kakarla" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+financial-data-pipeline = "financial_data_pipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.13.16,<0.14.0"]
+build-backend = "uv_build"
