@@ -57,7 +57,7 @@ for invoice in invoices:
         invoice.payment_status()
     )
     
-    total_invoiced = 0
+total_invoiced = 0
 total_paid = 0
 total_outstanding = 0
 
