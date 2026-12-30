@@ -54,9 +54,10 @@ try:
     print("Total invoices:", total_records)
     print(f"Total invoiced amount: INR {total_amount:,}")
 
-except sqlite3.Error as error:
+except (sqlite3.Error, ValueError, KeyError, OSError) as error:
     connection.rollback()
     print("Database error:", error)
+    raise
 
 finally:
     connection.close()

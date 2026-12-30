@@ -44,6 +44,7 @@ try:
 except (sqlite3.Error, ValueError, KeyError, OSError) as error:
     connection.rollback()
     print("Payment loading error:", error)
+    raise
 
 finally:
     connection.close()
