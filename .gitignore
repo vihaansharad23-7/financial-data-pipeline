@@ -4,3 +4,9 @@ __pycache__/
 .env
 dist/
 .pytest_cache/
+
+# Generated SQLite database files
+data/finance.db
+data/finance.db-journal
+data/finance.db-wal
+data/finance.db-shm
